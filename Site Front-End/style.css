@@ -1,0 +1,82 @@
+@import url("Styles/menu.css");
+@import url("Styles/nosso-trabalho.css");
+@import url("Styles/nossas-unidades.css");
+@import url("Styles/contato.css");
+@import url("Styles/footer.css");
+@import url("Styles/inicio.css");
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+.theme-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffffff;
+    border: none;
+    padding: 12px 14px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    transition: .3s;
+    z-index: 200;
+}
+
+body.dark .theme-btn {
+    background: #333;
+    color: #fff;
+}
+
+
+body.dark {
+    background-color: #111;
+    color: #e8e8e8;
+}
+
+
+body.dark .menu {
+    background-color: #0e0e0e;
+}
+
+
+body.dark .card {
+    background-color: #141414;
+}
+
+body.dark .card-descricao {
+    color: #dcdcdc;
+}
+
+
+body.dark .section-nosso-trabalho {
+    background-color: #111;
+}
+
+body.dark footer {
+    background-color: #0e0e0e;
+}
+
+body.dark .unidades-section {
+    background-color: #111;
+}
+
+body.dark .contato-section {
+    background-color: #111;
+}
